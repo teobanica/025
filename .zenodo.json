@@ -1,0 +1,25 @@
+{
+  "title": "On deformations of McNulty-Weigert and other matrices",
+  "description": "<p>Preprint (50 pages, PDF and LaTeX source), together with the Python verification programs.</p><p>At the order-10 McNulty-Weigert matrix H₅, the defect is 8 and the dephased local dimension is 4. We identify 4 entries whose phases can be varied freely. For generic choices of these phases, exactly 27 nearby labeled completions have a nontrivial permutation symmetry. We also express the defect as a rectangle partition function for outer matrix F₂, compute the Berezin spectrum of deformed coprime Fourier products, and characterize the projective McNulty-Weigert matrices that admit a master representative.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Codex"
+    }
+  ],
+  "keywords": [
+    "complex Hadamard matrices",
+    "McNulty-Weigert matrices",
+    "defect of a Hadamard matrix",
+    "mutually unbiased bases",
+    "Butson matrices",
+    "Berezin transform",
+    "master Hadamard matrices"
+  ]
+}
